@@ -66,4 +66,18 @@ public class AppiumTest {
 }
 ```
 
+Now you can run your test from command line with:  
+  
+    TESTOBJECT_API_KEY='7034712A82314092B5AAB2F0C18C93E2' TESTOBJECT_PROJECT='api-demos' TESTOBJECT_APP_ID=1 TESTOBJECT_DEVICE=LG_Nexus_4_E960_real mvn test  
+
+
+Example script with uploading an apk first:  
+
+```bash
+#!/bin/bash
+
+APP_ID=$(curl -u "testobject:7034712A82314092B5AAB2F0C18C93E2" -X POST https://app.testobject.com:443/api/storage/upload -H "Content-Type: application/octet-stream" --data-binary @your_app.apk)
+TESTOBJECT_API_KEY='7034712A82314092B5AAB2F0C18C93E2' TESTOBJECT_PROJECT='api-demos' TESTOBJECT_APP_ID=$APP_ID TESTOBJECT_DEVICE=LG_Nexus_4_E960_real mvn test
+```
+
 
