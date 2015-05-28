@@ -6,4 +6,4 @@
 
 [Android Studio](https://developer.android.com/sdk/index.html)  
 
-While installing Android Studio please install Lollipop emulator (SDK level 22)
+While installing Android Studio please install Lollipop emulator (SDK level 22) - should be the default one.
